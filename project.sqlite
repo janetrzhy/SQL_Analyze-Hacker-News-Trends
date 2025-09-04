@@ -1,0 +1,4 @@
+SELECT strftime('%H', timestamp) as 'Hour', round(avg(score), 2) as 'Average score', count(*) as 'number of stories'
+FROM hacker_news
+Where timestamp <> 'NULL'
+GROUP BY 1;
